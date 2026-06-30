@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resubmit Jobs"
+  short_description: "Prepare and resubmit failed Slurm jobs safely."
+  default_prompt: "Use the resubmit skill to prepare failed jobs for resubmission: inspect orbital folders, clean qarchive.h5 files if needed, verify partitions and inputs, then ask before submitting."
