@@ -9,6 +9,7 @@ Custom Codex skills developed on the Berkeley cluster.
 - `partition`: inspect and update Slurm partition/account/QOS settings.
 - `proj_notes`: update persistent project notes.
 - `resubmit`: inspect and resubmit Q-Chem/Slurm benchmark jobs.
+- `skill-learned`: sync custom Codex skills into this GitHub repo, update README descriptions, commit, and push changes.
 
 System-provided skills from `.codex/skills/.system` are intentionally excluded.
 

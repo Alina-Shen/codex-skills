@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Learned"
+  short_description: "Commit and publish custom Codex skill changes."
+  default_prompt: "Commit my Codex skill changes to the GitHub skills repo and update the README."
